@@ -21,7 +21,7 @@ export default function Profile() {
         <Star className="w-12" color="pink"/>
         <p className="text-5xl">Alias <span className="text-accent-primary">Eloïse Marien</span></p>
       </div>
-      <p className=" pt-5">Je suis graphiste basée a Limoges, enchantée de faire votre connaissance !</p>
+      <p className=" pt-5">Je suis graphiste basée à Bourges, enchantée de faire votre connaissance !</p>
       <div className="mt-15 flex items-center gap-4">
         <div className="w-2/3 h-0.5 bg-accent-tertiary"></div>
         <Star color="pink"/>
